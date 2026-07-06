@@ -1,0 +1,20 @@
+{
+  "id": "slot-2026-07-06-001",
+  "title": "Бронирование: Слот для мастер-класса по пасте",
+  "description": "Слот на 2 человека для участия в мастер-классе по приготовлению пасты.",
+  "exported": { "format": "json", "exported_at": "2026-07-06T10:20:00Z" },
+  "images": [
+    { "url": "images/slots/pasta_class.jpg", "caption": "Мастер-класс по пасте", "alt": "участники на кухне" }
+  ],
+  "rating": { "score": 4.9, "votes": 48 },
+  "metadata": { "category": "event", "capacity": 2, "duration_minutes": 90, "price": 45.0, "currency": "USD" },
+  "actions": [
+    { "step": 1, "instruction": "Клиент выбирает дату и количество участников через форму.", "expected_outcome": "выбран слот и предварительная цена" },
+    { "step": 2, "instruction": "Система резервирует место и отправляет подтверждение на email.", "expected_outcome": "email с деталями брони" },
+    { "step": 3, "instruction": "Приход на мероприятие и участие в мастер-классе.", "expected_outcome": "участники успешно завершили сессию" }
+  ],
+  "expectations": "Участники уйдут с навыком приготовления базовой пасты и рецептом.",
+  "result": { "status": "confirmed", "attended": false },
+  "booking_policy": { "cancellation_hours": 24, "refund": "full_before_deadline" },
+  "contact": { "organizer_name": "Chef Marco", "email": "chef@cooking.example" }
+}

@@ -1,0 +1,34 @@
+get:
+  summary: Get available slots
+  operationId: listSlots
+  description: Returns slots for the requested period, including program and chef details.
+  tags:
+    - Slots
+  parameters:
+    - name: from
+      in: query
+      required: false
+      schema:
+        type: string
+        format: date-time
+    - name: to
+      in: query
+      required: false
+      schema:
+        type: string
+        format: date-time
+  responses:
+    '200':
+      description: List of available slots
+      content:
+        application/json:
+          schema:
+            type: array
+            items:
+              $ref: '../components/schemas/Slot.yaml'
+    '400':
+      description: Invalid query parameters
+      content:
+        application/json:
+          schema:
+            $ref: '../components/schemas/BookingError.yaml'

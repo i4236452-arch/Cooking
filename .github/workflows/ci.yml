@@ -1,0 +1,53 @@
+name: CI
+
+on:
+  push:
+    branches: [ main, master ]
+  pull_request:
+    branches: [ main, master ]
+
+jobs:
+  test-migrations:
+    runs-on: ubuntu-latest
+    services:
+      postgres:
+        image: postgres:16-alpine
+        env:
+          POSTGRES_DB: cooking
+          POSTGRES_USER: cooking
+          POSTGRES_PASSWORD: cooking
+        ports:
+          - 5432:5432
+        options: >-
+          --health-cmd="pg_isready -U cooking -d cooking" --health-interval=5s --health-timeout=5s --health-retries=10
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Install dependencies
+        run: |
+          python -m pip install --upgrade pip
+          pip install -r backend/requirements.txt
+
+      - name: Run migrations
+        env:
+          POSTGRES_DB: cooking
+          POSTGRES_USER: cooking
+          POSTGRES_PASSWORD: cooking
+          POSTGRES_HOST: localhost
+          POSTGRES_PORT: 5432
+        run: python backend/migrate.py
+
+      - name: Run pytest
+        env:
+          POSTGRES_DB: cooking
+          POSTGRES_USER: cooking
+          POSTGRES_PASSWORD: cooking
+          POSTGRES_HOST: localhost
+          POSTGRES_PORT: 5432
+        run: pytest backend/tests -q

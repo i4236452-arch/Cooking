@@ -1,0 +1,17 @@
+type: object
+required:
+  - id
+  - title
+  - description
+  - difficulty
+properties:
+  id:
+    type: string
+    format: uuid
+  title:
+    type: string
+  description:
+    type: string
+  difficulty:
+    type: string
+    enum: [beginner, intermediate, advanced]

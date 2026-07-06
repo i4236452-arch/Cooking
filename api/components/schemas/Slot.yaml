@@ -1,0 +1,36 @@
+type: object
+required:
+  - id
+  - program
+  - chef
+  - startsAt
+  - durationMinutes
+  - price
+  - status
+  - availableSeats
+  - address
+properties:
+  id:
+    type: string
+    format: uuid
+  program:
+    $ref: './Program.yaml'
+  chef:
+    $ref: './Chef.yaml'
+  startsAt:
+    type: string
+    format: date-time
+  durationMinutes:
+    type: integer
+    minimum: 1
+  price:
+    type: number
+    format: float
+  status:
+    type: string
+    enum: [active, cancelled, full]
+  availableSeats:
+    type: integer
+    minimum: 0
+  address:
+    type: string

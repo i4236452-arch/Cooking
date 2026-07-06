@@ -1,0 +1,31 @@
+post:
+  summary: Create a booking
+  operationId: createBooking
+  description: Creates a booking for a slot with equipment choice and allergy information.
+  tags:
+    - Bookings
+  requestBody:
+    required: true
+    content:
+      application/json:
+        schema:
+          $ref: '../components/schemas/BookingCreateRequest.yaml'
+  responses:
+    '201':
+      description: Booking created successfully
+      content:
+        application/json:
+          schema:
+            $ref: '../components/schemas/BookingCreateResponse.yaml'
+    '409':
+      description: No seats available for the slot
+      content:
+        application/json:
+          schema:
+            $ref: '../components/schemas/BookingError.yaml'
+    '410':
+      description: Slot is unavailable or already started
+      content:
+        application/json:
+          schema:
+            $ref: '../components/schemas/BookingError.yaml'

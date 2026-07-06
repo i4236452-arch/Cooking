@@ -1,0 +1,28 @@
+{
+  "id": "recipe-003",
+  "title": "Освежающий салат с киноа и авокадо",
+  "description": "Лёгкий питательный салат с киноа, авокадо, огурцом и лаймовым дрессингом — отличный гарнир или самостоятельное блюдо.",
+  "exported": { "format": "json", "exported_at": "2026-07-06T10:10:00Z" },
+  "images": [
+    { "url": "images/salad/main.jpg", "caption": "Салат с киноа и авокадо", "alt": "салат в миске" }
+  ],
+  "rating": { "score": 4.8, "votes": 85 },
+  "metadata": { "category": "salad", "difficulty": "easy", "servings": 2, "prep_time_minutes": 15 },
+  "ingredients": [
+    { "name": "киноа", "amount": "100g" },
+    { "name": "авокадо", "amount": "1 шт" },
+    { "name": "огурец", "amount": "1 шт" },
+    { "name": "лайм сок", "amount": "1 ст.л." },
+    { "name": "оливковое масло", "amount": "1 ст.л." },
+    { "name": "соль", "amount": "по вкусу" }
+  ],
+  "actions": [
+    { "step": 1, "instruction": "Отварите киноа согласно инструкции и остудите.", "duration_minutes": 15 },
+    { "step": 2, "instruction": "Нарежьте авокадо и огурец крупными кубиками.", "duration_minutes": 5 },
+    { "step": 3, "instruction": "Смешайте киноа с овощами, заправьте лаймом и маслом.", "duration_minutes": 2 }
+  ],
+  "expectations": "Салат должен быть свежим, с яркой кислинкой лайма.",
+  "result": { "texture": "хрустящая vs мягкая", "taste": "кисло-свежий" },
+  "diet": ["gluten-free", "vegetarian"],
+  "notes": "Можно добавить кинзу или петрушку по вкусу."
+}

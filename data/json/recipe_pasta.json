@@ -1,0 +1,43 @@
+{
+  "id": "recipe-001",
+  "title": "Паста с томатно-чесночным соусом",
+  "description": "Быстрая и вкусная паста с домашним томатно-чесночным соусом, подходящая для ужина на двоих.",
+  "exported": {
+    "format": "json",
+    "exported_at": "2026-07-06T10:00:00Z",
+    "source": "recipe_author_upload"
+  },
+  "images": [
+    { "url": "images/pasta/main.jpg", "caption": "Готовая паста", "alt": "паста в тарелке" },
+    { "url": "images/pasta/step1.jpg", "caption": "Обжарка чеснока", "alt": "чеснок на сковороде" }
+  ],
+  "rating": { "score": 4.7, "votes": 342 },
+  "metadata": {
+    "category": "dinner",
+    "cuisine": "italian",
+    "difficulty": "easy",
+    "servings": 2,
+    "prep_time_minutes": 10,
+    "cook_time_minutes": 15
+  },
+  "ingredients": [
+    { "name": "паста", "amount": "200g" },
+    { "name": "помидоры (консервированные)", "amount": "400g" },
+    { "name": "чеснок", "amount": "3 зубчика" },
+    { "name": "оливковое масло", "amount": "2 ст.л." },
+    { "name": "соль", "amount": "по вкусу" },
+    { "name": "перец", "amount": "по вкусу" }
+  ],
+  "actions": [
+    { "step": 1, "instruction": "Отварите пасту до состояния al dente согласно инструкции на упаковке.", "duration_minutes": 10, "expectation": "паста мягкая, но с легким сопротивлением" },
+    { "step": 2, "instruction": "На сковороде разогрейте масло, обжарьте мелко нарезанный чеснок до золотистого цвета.", "duration_minutes": 2, "expectation": "чеснок чуть золотистый, не подгоревший" },
+    { "step": 3, "instruction": "Добавьте помидоры, тушите 6–8 минут, приправьте солью и перцем.", "duration_minutes": 8, "expectation": "соус загустел и стал ароматным" },
+    { "step": 4, "instruction": "Смешайте пасту с соусом, прогрейте вместе 1 минуту и подавайте.", "duration_minutes": 1, "expectation": "ингредиенты равномерно соединены" }
+  ],
+  "expectations": "Результат — сочная паста с насыщенным томатно-чесночным вкусом, готовая через 25 минут.",
+  "result": { "taste": "tomato-garlic-forward", "texture": "al-dente", "serve_suggestion": "посыпать пармезаном и зеленью" },
+  "notes": "Можно добавить чили для остроты или оливки для солёного оттенка.",
+  "reviews": [
+    { "author": "Olga", "date": "2026-06-10", "comment": "Просто и вкусно!", "stars": 5 }
+  ]
+}

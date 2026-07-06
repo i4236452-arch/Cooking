@@ -1,0 +1,35 @@
+openapi: 3.1.0
+info:
+  title: Cooking booking API
+  version: 0.1.0
+  description: >-
+    Контракт между клиентским приложением и бэкендом для просмотра доступных
+    слотов, создания броней, загрузки подтверждения оплаты и отмены брони.
+servers:
+  - url: https://api.example.com
+    description: Example backend
+paths:
+  /slots:
+    $ref: './paths/slots.yaml'
+  /bookings:
+    $ref: './paths/bookings.yaml'
+  /bookings/{bookingId}/screenshot:
+    $ref: './paths/bookings-screenshot.yaml'
+  /bookings/{bookingId}/cancel:
+    $ref: './paths/bookings-cancel.yaml'
+components:
+  schemas:
+    Slot:
+      $ref: './components/schemas/Slot.yaml'
+    Program:
+      $ref: './components/schemas/Program.yaml'
+    Chef:
+      $ref: './components/schemas/Chef.yaml'
+    BookingCreateRequest:
+      $ref: './components/schemas/BookingCreateRequest.yaml'
+    BookingCreateResponse:
+      $ref: './components/schemas/BookingCreateResponse.yaml'
+    BookingError:
+      $ref: './components/schemas/BookingError.yaml'
+    BookingCancelResponse:
+      $ref: './components/schemas/BookingCancelResponse.yaml'

@@ -1,0 +1,27 @@
+{
+  "id": "recipe-002",
+  "title": "Ратауи (Ratatouille) — овощное рагу",
+  "description": "Насыщенное овощное рагу из баклажанов, кабачков и помидоров — вегетарианское и сытное блюдо.",
+  "exported": { "format": "json", "exported_at": "2026-07-06T10:05:00Z" },
+  "images": [
+    { "url": "images/ratatouille/main.jpg", "caption": "Ратауи на тарелке", "alt": "овощное рагу" }
+  ],
+  "rating": { "score": 4.6, "votes": 210 },
+  "metadata": { "category": "dinner", "cuisine": "french", "difficulty": "medium", "servings": 4 },
+  "ingredients": [
+    { "name": "баклажан", "amount": "1 шт" },
+    { "name": "кабачок", "amount": "1 шт" },
+    { "name": "помидоры", "amount": "3 шт" },
+    { "name": "лук", "amount": "1 шт" },
+    { "name": "чеснок", "amount": "2 зубчика" },
+    { "name": "оливковое масло", "amount": "3 ст.л." }
+  ],
+  "actions": [
+    { "step": 1, "instruction": "Порежьте овощи средними ломтиками.", "duration_minutes": 10 },
+    { "step": 2, "instruction": "Тушите лук с чесноком, добавьте остальные овощи и томите под крышкой 20–25 минут.", "duration_minutes": 25 },
+    { "step": 3, "instruction": "Приправьте солью, перцем, добавьте тимьян и готовьте ещё 5 минут.", "duration_minutes": 5 }
+  ],
+  "expectations": "Овощи должны стать мягкими и пропитаться ароматами трав.",
+  "result": { "appearance": "слегка карамелизированные края", "taste": "умеренно пряный, овощной" },
+  "tags": ["vegetarian", "seasonal", "main"]
+}

@@ -1,0 +1,25 @@
+post:
+  summary: Cancel a booking
+  description: Cancels a booking by the client.
+  tags:
+    - Bookings
+  parameters:
+    - name: bookingId
+      in: path
+      required: true
+      schema:
+        type: string
+        format: uuid
+  responses:
+    '200':
+      description: Booking cancelled successfully
+      content:
+        application/json:
+          schema:
+            $ref: '../components/schemas/BookingCancelResponse.yaml'
+    '404':
+      description: Booking not found
+      content:
+        application/json:
+          schema:
+            $ref: '../components/schemas/BookingError.yaml'

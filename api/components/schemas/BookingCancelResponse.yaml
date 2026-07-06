@@ -1,0 +1,14 @@
+type: object
+required:
+  - bookingId
+  - status
+properties:
+  bookingId:
+    type: string
+    format: uuid
+  status:
+    type: string
+    enum: [cancelled]
+  refundPolicy:
+    type: string
+    enum: [full_refund, no_refund]

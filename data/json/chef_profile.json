@@ -1,0 +1,20 @@
+{
+  "id": "chef-007",
+  "title": "Профиль повара — Marco Rossi",
+  "description": "Профессиональный шеф-повар, ведущий мастер-классы по итальянской кухне.",
+  "exported": { "format": "json", "exported_at": "2026-07-06T10:25:00Z" },
+  "images": [
+    { "url": "images/chefs/marco.jpg", "caption": "Chef Marco in kitchen", "alt": "профиль шефа" }
+  ],
+  "rating": { "score": 4.95, "votes": 128 },
+  "metadata": { "specialty": ["pasta", "regional italian"], "years_experience": 12 },
+  "actions": [
+    { "step": 1, "instruction": "Проведение мастер-класса — демо приготовления, практика участников.", "outcome": "участники научились технике" },
+    { "step": 2, "instruction": "Подготовка материалов и рецептур для участников.", "outcome": "раздаточные материалы и рецепт" }
+  ],
+  "expectations": "Высокий уровень взаимодействия и практическая польза для участников.",
+  "result_examples": [
+    { "example_id": "recap-001", "description": "Фото и рецепт, отправленные участникам после занятия." }
+  ],
+  "contact": { "email": "marco@example.com", "phone": "+39-06-1234567" }
+}

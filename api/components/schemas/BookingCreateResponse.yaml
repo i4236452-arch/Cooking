@@ -1,0 +1,18 @@
+type: object
+required:
+  - bookingId
+  - status
+  - expiresAt
+properties:
+  bookingId:
+    type: string
+    format: uuid
+  status:
+    type: string
+    enum: [awaiting_payment, paid, cancelled, expired]
+  expiresAt:
+    type: string
+    format: date-time
+  paymentStatus:
+    type: string
+    enum: [pending, uploaded, confirmed, cancelled]

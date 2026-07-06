@@ -1,0 +1,14 @@
+type: object
+required:
+  - slotId
+  - equipmentChoice
+  - allergies
+properties:
+  slotId:
+    type: string
+    format: uuid
+  equipmentChoice:
+    type: string
+    enum: [rental, own]
+  allergies:
+    type: string
